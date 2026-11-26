@@ -30,13 +30,13 @@ Aquí tienes las respuestas a lo que más nos preguntan antes de reservar. Si no
 - P: ¿Cuántos baños tiene?
   R: Dos baños y un aseo.
 - P: ¿Cuál es la estancia mínima?
-  R: 2 noches. A partir de 4 noches hay un 10 % de descuento reservando directamente.
+  R: 2 noches. A partir de 3 noches hay un 10 % de descuento reservando directamente.
 - P: ¿A qué hora es la entrada y la salida?
   R: La entrada es de 16:00 a 21:00 y la salida, hasta las 12:00. Avísanos de la hora a la que llegarás.
 - P: ¿Cómo se reserva?
-  R: Escríbenos por WhatsApp o por correo con las fechas y el número de personas. Te confirmamos la disponibilidad y el precio. Para reservar se paga una señal del 50 % y el resto, 7 días antes de la llegada, por transferencia o Bizum. No hay fianza.
+  R: Escríbenos por WhatsApp o por correo con las fechas y el número de personas. Te confirmamos la disponibilidad y el precio. La reserva queda confirmada con una señal del 30 % del precio total y el resto se paga una semana antes de la llegada. No hay fianza.
 - P: ¿Cuál es la política de cancelación?
-  R: Si cancelas con 30 días o más de antelación, te devolvemos la señal entera. Entre 29 y 15 días, la mitad. Con menos de 15 días, no hay devolución. Lo tienes todo en las condiciones de reserva.
+  R: Si cancelas 60 días o más antes de la llegada, te devolvemos toda la señal. Con menos de 60 días de antelación o si no te presentas, no se devuelve el importe pagado. Lo tienes todo en las condiciones de reserva.
 - P: ¿Se paga la tasa turística aparte?
   R: Sí. El impuesto sobre estancias en establecimientos turísticos de Cataluña se paga aparte, por persona y noche, según las tarifas vigentes de la Generalitat. Te lo detallamos al darte el precio.
 - P: ¿Se admiten mascotas?
@@ -502,7 +502,7 @@ Cal Serraller es una casa rural entera para hasta seis personas, en el Raval del
 - P: ¿Hay aparcamiento?
   R: Sí, gratuito en la calle, delante de casa o a pocos metros.
 - P: ¿Hay una estancia mínima?
-  R: Sí, de 2 noches. A partir de 4 noches hay un 10 % de descuento reservando directamente.
+  R: Sí, de 2 noches. A partir de 3 noches hay un 10 % de descuento reservando directamente.
 
 ### Joaquim Mir y los pintores de Miravet
 URL: https://calserraller.com/historia-de-miravet/joaquim-mir-y-pintores-de-miravet/
@@ -630,13 +630,13 @@ Aquí tens les respostes al que més ens pregunten abans de reservar. Si no trob
 - P: Quants banys té?
   R: Dos banys i un bany de servei.
 - P: Quina és l'estada mínima?
-  R: 2 nits. A partir de 4 nits hi ha un 10 % de descompte reservant directament.
+  R: 2 nits. A partir de 3 nits hi ha un 10 % de descompte reservant directament.
 - P: A quina hora és l'entrada i la sortida?
   R: L'entrada és de 16:00 a 21:00 i la sortida, fins a les 12:00. Avisa'ns de l'hora a què arribaràs.
 - P: Com es reserva?
-  R: Escriu-nos per WhatsApp o per correu amb les dates i el nombre de persones. Et confirmem la disponibilitat i el preu. Per reservar es paga una paga i senyal del 50 % i la resta, 7 dies abans de l'arribada, per transferència o Bizum. No hi ha fiança.
+  R: Escriu-nos per WhatsApp o per correu amb les dates i el nombre de persones. Et confirmem la disponibilitat i el preu. La reserva queda confirmada amb una paga i senyal del 30 % del preu total i la resta es paga una setmana abans de l'arribada. No hi ha fiança.
 - P: Quina és la política de cancel·lació?
-  R: Si cancel·les amb 30 dies o més d'antelació, et retornem la paga i senyal sencera. Entre 29 i 15 dies, la meitat. Amb menys de 15 dies, no hi ha devolució. Ho tens tot a les condicions de reserva.
+  R: Si cancel·les 60 dies o més abans de l'arribada, et retornem tota la paga i senyal. Amb menys de 60 dies d'antelació o si no et presentes, no es retorna l'import pagat. Ho tens tot a les condicions de reserva.
 - P: Es paga la taxa turística a part?
   R: Sí. L'impost sobre estades en establiments turístics de Catalunya es paga a part, per persona i nit, segons les tarifes vigents de la Generalitat. Te'l detallem quan et donem el preu.
 - P: S'admeten mascotes?
@@ -1102,7 +1102,7 @@ Cal Serraller és una casa rural sencera per a fins a sis persones, al Raval del
 - P: Hi ha aparcament?
   R: Sí, gratuït al carrer, davant de casa o a pocs metres.
 - P: Hi ha una estada mínima?
-  R: Sí, de 2 nits. A partir de 4 nits hi ha un 10 % de descompte reservant directament.
+  R: Sí, de 2 nits. A partir de 3 nits hi ha un 10 % de descompte reservant directament.
 
 ### Joaquim Mir i els pintors de Miravet
 URL: https://calserraller.com/ca/historia-de-miravet/joaquim-mir-i-els-pintors/
@@ -1230,13 +1230,13 @@ Here are the answers to the questions we are asked most often before people book
 - P: How many bathrooms are there?
   R: Two bathrooms and a separate toilet.
 - P: What is the minimum stay?
-  R: 2 nights. For stays of 4 nights or more there is a 10% discount when you book directly.
+  R: 2 nights. For stays of 3 nights or more there is a 10% discount when you book directly.
 - P: What are the check-in and check-out times?
   R: Check-in is from 16:00 to 21:00 and check-out is by 12:00. Let us know what time you will arrive.
 - P: How do I book?
-  R: Write to us on WhatsApp or by email with your dates and the number of guests. We will confirm availability and the price. To book, you pay a 50% deposit and the rest 7 days before arrival, by bank transfer or Bizum. There is no security deposit.
+  R: Write to us on WhatsApp or by email with your dates and the number of guests. We will confirm availability and the price. The booking is confirmed with a deposit of 30% of the total price, and the rest is paid one week before arrival. There is no security deposit.
 - P: What is the cancellation policy?
-  R: If you cancel 30 days or more in advance, we refund the full deposit. Between 29 and 15 days, half. With less than 15 days' notice, there is no refund. You will find everything in the booking conditions.
+  R: If you cancel 60 days or more before arrival, we refund the full deposit. With less than 60 days' notice or if you do not show up, the amount paid is not refunded. You will find everything in the booking conditions.
 - P: Is the tourist tax paid separately?
   R: Yes. Catalonia's tax on stays in tourist establishments is paid separately, per person per night, at the rates currently set by the Generalitat. We give you the details when we quote the price.
 - P: Are pets allowed?
@@ -1702,7 +1702,7 @@ Cal Serraller is an entire holiday house for up to six people, in the Raval dels
 - P: Is there parking?
   R: Yes, free on the street, in front of the house or a few metres away.
 - P: Is there a minimum stay?
-  R: Yes, 2 nights. From 4 nights there is a 10% discount when you book direct.
+  R: Yes, 2 nights. From 3 nights there is a 10% discount when you book direct.
 
 ### Joaquim Mir and the painters of Miravet
 URL: https://calserraller.com/en/history-of-miravet/joaquim-mir-and-the-painters/
@@ -1830,13 +1830,13 @@ Voici les réponses aux questions qu'on nous pose le plus souvent avant de rése
 - P: Combien y a-t-il de salles de bains ?
   R: Deux salles de bains et des toilettes séparées.
 - P: Quelle est la durée minimale du séjour ?
-  R: 2 nuits. À partir de 4 nuits, il y a 10 % de réduction en réservant directement.
+  R: 2 nuits. À partir de 3 nuits, il y a 10 % de réduction en réservant directement.
 - P: À quelle heure sont l'arrivée et le départ ?
   R: L'arrivée se fait de 16:00 à 21:00 et le départ jusqu'à 12:00. Indiquez-nous votre heure d'arrivée.
 - P: Comment réserver ?
-  R: Écrivez-nous par WhatsApp ou par e-mail avec les dates et le nombre de personnes. Nous vous confirmons la disponibilité et le prix. Pour réserver, vous versez un acompte de 50 % et le solde 7 jours avant l'arrivée, par virement ou par Bizum. Il n'y a pas de caution.
+  R: Écrivez-nous par WhatsApp ou par e-mail avec les dates et le nombre de personnes. Nous vous confirmons la disponibilité et le prix. La réservation est confirmée par un acompte de 30 % du prix total, et le solde est payé une semaine avant l'arrivée. Il n'y a pas de caution.
 - P: Quelles sont les conditions d'annulation ?
-  R: Si vous annulez 30 jours ou plus à l'avance, nous vous remboursons la totalité de l'acompte. Entre 29 et 15 jours, la moitié. À moins de 15 jours, il n'y a pas de remboursement. Tout est détaillé dans les conditions de réservation.
+  R: Si vous annulez 60 jours ou plus avant l'arrivée, nous vous remboursons la totalité de l'acompte. À moins de 60 jours ou en cas d'absence, le montant payé n'est pas remboursé. Tout est détaillé dans les conditions de réservation.
 - P: La taxe de séjour est-elle à payer en plus ?
   R: Oui. L'impôt sur les séjours dans les établissements touristiques de Catalogne se paie en plus, par personne et par nuit, selon les tarifs en vigueur de la Generalitat. Nous vous le détaillons avec le prix.
 - P: Les animaux sont-ils acceptés ?
@@ -2302,7 +2302,7 @@ Cal Serraller est une maison rurale entière pour six personnes au maximum, dans
 - P: Y a-t-il un parking ?
   R: Oui, gratuit dans la rue, devant la maison ou à quelques mètres.
 - P: Y a-t-il un séjour minimum ?
-  R: Oui, de 2 nuits. À partir de 4 nuits, 10 % de réduction en réservant directement.
+  R: Oui, de 2 nuits. À partir de 3 nuits, 10 % de réduction en réservant directement.
 
 ### Joaquim Mir et les peintres de Miravet
 URL: https://calserraller.com/fr/histoire-de-miravet/joaquim-mir-et-les-peintres/
@@ -2430,13 +2430,13 @@ Aqui tem as respostas ao que mais nos perguntam antes de reservar. Se não encon
 - P: Quantas casas de banho tem?
   R: Duas casas de banho e um lavabo.
 - P: Qual é a estadia mínima?
-  R: 2 noites. A partir de 4 noites há um desconto de 10 % reservando diretamente.
+  R: 2 noites. A partir de 3 noites há um desconto de 10 % reservando diretamente.
 - P: A que horas é a entrada e a saída?
   R: A entrada é das 16:00 às 21:00 e a saída, até às 12:00. Avise-nos da hora a que vai chegar.
 - P: Como se reserva?
-  R: Escreva-nos por WhatsApp ou por e-mail com as datas e o número de pessoas. Confirmamos a disponibilidade e o preço. Para reservar paga-se um sinal de 50 % e o resto, 7 dias antes da chegada, por transferência ou Bizum. Não há caução.
+  R: Escreva-nos por WhatsApp ou por e-mail com as datas e o número de pessoas. Confirmamos a disponibilidade e o preço. A reserva fica confirmada com um sinal de 30 % do preço total e o resto paga-se uma semana antes da chegada. Não há caução.
 - P: Qual é a política de cancelamento?
-  R: Se cancelar com 30 dias ou mais de antecedência, devolvemos o sinal na totalidade. Entre 29 e 15 dias, metade. Com menos de 15 dias, não há reembolso. Tem tudo nas condições de reserva.
+  R: Se cancelar 60 dias ou mais antes da chegada, devolvemos o sinal na totalidade. Com menos de 60 dias de antecedência ou se não comparecer, o valor pago não é devolvido. Tem tudo nas condições de reserva.
 - P: A taxa turística paga-se à parte?
   R: Sim. O imposto sobre estadias em estabelecimentos turísticos da Catalunha paga-se à parte, por pessoa e noite, segundo as tarifas em vigor da Generalitat. Indicamos-lho em detalhe quando lhe dermos o preço.
 - P: São aceites animais de estimação?
@@ -2902,7 +2902,7 @@ A Cal Serraller é uma casa rural inteira para até seis pessoas, no Raval dels 
 - P: Há estacionamento?
   R: Sim, gratuito na rua, em frente à casa ou a poucos metros.
 - P: Há estadia mínima?
-  R: Sim, de 2 noites. A partir de 4 noites há 10 % de desconto reservando diretamente.
+  R: Sim, de 2 noites. A partir de 3 noites há 10 % de desconto reservando diretamente.
 
 ### Joaquim Mir e os pintores de Miravet
 URL: https://calserraller.com/pt/historia-de-miravet/joaquim-mir-e-os-pintores/
